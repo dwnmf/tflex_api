@@ -62,8 +62,3 @@ python scripts\convert_tflex_docs.py --raw raw --out llm --chm-extract .tmp_chm_
 ```
 
 4. Remove `.tmp_chm_extract` after conversion.
-
-## Rights Notice
-
-This repository is a converted copy of documentation from a local T-FLEX CAD 17 installation. Publication or redistribution should be done only if your T-FLEX CAD license and the documentation rights allow it.
-
